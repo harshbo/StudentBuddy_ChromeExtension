@@ -35,10 +35,6 @@ A simple, lightweight Chrome Extension to help students stay productive and orga
 5. Select the `student-buddy-extension/` folder  
 6. Click the extension icon and start using!
 
-## 📝 Author
-
-Made with ❤️ by [Kiran Naik L](https://github.com/Kiran2004L)
-
 ---
 
 > Feel free to contribute or fork the project!
